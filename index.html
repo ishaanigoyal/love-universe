@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Story</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- LANDING -->
+<div id="landing">
+    <h1>Happy 6 Months... To Us ♡</h1>
+    <p>23-10-2025 ~ ∞</p>
+    <button id="startBtn">Begin Our Story...</button>
+</div>
+
+<!-- LOADING -->
+<div id="loading" class="hidden">
+    <p>The actual stars on 23 October '25</p>
+</div>
+
+<!-- CANVAS (SPACE + EARTH) -->
+<canvas id="scene"></canvas>
+
+<!-- MAP -->
+<div id="mapSection" class="hidden">
+    <h2>A Map of Us</h2>
+    <div id="map"></div>
+
+    <div id="legend">
+        ★ = milestones and firsts<br>
+        ♡ = our favorites / go to places<br>
+        ✦ = visited / food memories<br>
+        <br>Since 23-10-2025
+    </div>
+</div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_c8c8a73467.mp3">
+</audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
